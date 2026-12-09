@@ -1,18 +1,18 @@
 [tool.poetry]
 name = "cfbd"
-version = "5.33.3"
+version = "5.34.2"
 description = "College Football Data API"
 authors = ["CollegeFootballData <admin@collegefootballdata.com>"]
 license = "MIT"
 readme = "README.md"
-repository = "https:////"
+repository = "https://github.com/GIT_USER_ID/GIT_REPO_ID"
 keywords = ["OpenAPI", "OpenAPI-Generator", "College Football Data API"]
 include = ["cfbd/py.typed"]
 
 [tool.poetry.dependencies]
-python = "^3.8"
+python = ">=3.11,<3.15"
 
-urllib3 = ">= 1.25.3"
+urllib3 = ">= 1.26.0"
 python-dateutil = ">=2.8.2"
 pydantic = "^1.10.5, <2"
 aenum = ">=3.1.11"

@@ -238,7 +238,6 @@ cfbd/models/rushing_direction_production.py
 cfbd/models/rushing_play.py
 cfbd/models/rushing_play_clock.py
 cfbd/models/schedule_game.py
-cfbd/models/schedule_game_season_type.py
 cfbd/models/schedule_window.py
 cfbd/models/scoreboard_game.py
 cfbd/models/scoreboard_game_betting.py
@@ -550,7 +549,6 @@ docs/RushingDirectionProduction.md
 docs/RushingPlay.md
 docs/RushingPlayClock.md
 docs/ScheduleGame.md
-docs/ScheduleGameSeasonType.md
 docs/ScheduleWindow.md
 docs/ScoreboardGame.md
 docs/ScoreboardGameBetting.md
@@ -870,7 +868,6 @@ test/test_rushing_direction_production.py
 test/test_rushing_play.py
 test/test_rushing_play_clock.py
 test/test_schedule_game.py
-test/test_schedule_game_season_type.py
 test/test_schedule_window.py
 test/test_scoreboard_game.py
 test/test_scoreboard_game_betting.py

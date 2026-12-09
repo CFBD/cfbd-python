@@ -7,7 +7,7 @@ Name | Type | Description | Notes
 **id** | **int** |  | 
 **season** | **int** |  | 
 **week** | **int** |  | 
-**season_type** | [**ScheduleGameSeasonType**](ScheduleGameSeasonType.md) |  | 
+**season_type** | **str** |  | 
 **start_date** | **datetime** |  | 
 **start_time_tbd** | **bool** |  | 
 **status** | [**GameStatus**](GameStatus.md) |  | 
