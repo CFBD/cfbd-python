@@ -4,6 +4,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**game_id** | **int** |  | 
 **season** | **int** |  | 
 **week** | **int** |  | 
 **season_type** | [**SeasonType**](SeasonType.md) |  | 
