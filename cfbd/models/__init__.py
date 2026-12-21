@@ -4,7 +4,7 @@
 """
     College Football Data API
 
-    Build college football applications, models, and analysis with game, team, player, recruiting, ranking, and advanced metrics data. Request an API key at CollegeFootballData.com.
+    Build college football applications, models, and analysis with game, team, player, recruiting, ranking, and advanced metrics data. Request an API key at CollegeFootballData.com. The MIT license applies only to this OpenAPI document. It does not cover the API implementation, access to the service, or the data.
 
     The version of the OpenAPI document: 5.34.4
     Contact: admin@collegefootballdata.com
