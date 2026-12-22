@@ -33,7 +33,7 @@ class RosterPlayer(BaseModel):
     height: Optional[Union[StrictFloat, StrictInt]] = Field(...)
     weight: Optional[StrictInt] = Field(...)
     jersey: Optional[StrictInt] = Field(...)
-    year: StrictInt = Field(...)
+    year: StrictInt = Field(default=..., description="Unknown class may appear as 1 or the requested season. Do not use this field to determine class or eligibility.")
     position: Optional[StrictStr] = Field(...)
     home_city: Optional[StrictStr] = Field(default=..., alias="homeCity")
     home_state: Optional[StrictStr] = Field(default=..., alias="homeState")

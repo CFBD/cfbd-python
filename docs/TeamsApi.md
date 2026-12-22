@@ -176,7 +176,7 @@ Name | Type | Description  | Notes
 
 
 
-Returns historical roster data.
+Returns roster membership for the requested season.
 
 ### Example
 

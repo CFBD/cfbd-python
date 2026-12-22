@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 **height** | **float** |  | 
 **weight** | **int** |  | 
 **jersey** | **int** |  | 
-**year** | **int** |  | 
+**year** | **int** | Unknown class may appear as 1 or the requested season. Do not use this field to determine class or eligibility. | 
 **position** | **str** |  | 
 **home_city** | **str** |  | 
 **home_state** | **str** |  | 

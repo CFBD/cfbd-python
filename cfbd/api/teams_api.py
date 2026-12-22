@@ -360,7 +360,7 @@ class TeamsApi:
     def get_roster(self, team : Annotated[Optional[StrictStr], Field(description="Team name.")] = None, year : Annotated[Optional[StrictInt], Field(description="Season year. Defaults to 2025.")] = None, classification : Annotated[Optional[DivisionClassification], Field(description="Division classification: `fbs` or `fcs`.")] = None, **kwargs) -> List[RosterPlayer]:  # noqa: E501
         """get_roster  # noqa: E501
 
-        Returns historical roster data.  # noqa: E501
+        Returns roster membership for the requested season.  # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
 
@@ -394,7 +394,7 @@ class TeamsApi:
     def get_roster_with_http_info(self, team : Annotated[Optional[StrictStr], Field(description="Team name.")] = None, year : Annotated[Optional[StrictInt], Field(description="Season year. Defaults to 2025.")] = None, classification : Annotated[Optional[DivisionClassification], Field(description="Division classification: `fbs` or `fcs`.")] = None, **kwargs) -> ApiResponse:  # noqa: E501
         """get_roster  # noqa: E501
 
-        Returns historical roster data.  # noqa: E501
+        Returns roster membership for the requested season.  # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
 
